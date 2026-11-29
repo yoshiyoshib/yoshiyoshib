@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-01",
+  "no": 28,
+  "kind": "idiom",
+  "status": "approved",
+  "theme": {
+    "en": "Idioms for difficult situations",
+    "ja": "困難・ピンチで使うイディオム"
+  },
+  "items": [
+    {
+      "term": "bite the bullet",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "覚悟を決める、つらいことに耐える",
+      "definition": "To force yourself to endure a painful or unpleasant situation.",
+      "example": "He dreaded the dentist, but finally **bit the bullet** and went.",
+      "example_ja": "歯医者が嫌だったが、覚悟を決めてようやく行った。",
+      "note": "戦場の手術で弾丸を噛んで耐えたことが語源。"
+    },
+    {
+      "term": "in hot water",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "困った立場に、ひどいトラブルに",
+      "definition": "In a situation that causes serious trouble or difficulty.",
+      "example": "He found himself **in hot water** after the leaked emails went public.",
+      "example_ja": "流出したメールが公開され、彼は苦しい立場に立たされた。",
+      "note": "get into / land in hot water とも言います。口語で頻出。"
+    },
+    {
+      "term": "weather the storm",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "（困難・荒波を）乗り越える",
+      "definition": "To successfully survive a difficult or turbulent period.",
+      "example": "The company **weathered the storm** and emerged stronger after the crisis.",
+      "example_ja": "その会社は危機を乗り越え、より強くなって立ち直った。",
+      "note": "weather は動詞で「乗り切る」の意味。名詞 weather とは別用法。"
+    },
+    {
+      "term": "rise to the occasion",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "局面に応じて実力を発揮する",
+      "definition": "To perform better than expected when facing a challenging situation.",
+      "example": "The rookie pitcher **rose to the occasion** and shut out the opposing team.",
+      "example_ja": "新人投手がここ一番で力を発揮し、相手チームを完封した。",
+      "note": "meet the moment とほぼ同義。フォーマル〜中立的な表現。"
+    },
+    {
+      "term": "out of your depth",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "手に負えない、自分の能力を超えた状況に",
+      "definition": "Involved in a situation that is too difficult for you to handle.",
+      "example": "She immediately felt **out of her depth** managing a 50-person team.",
+      "example_ja": "50人のチームを任されて、彼女はすぐに手に余ると感じた。",
+      "note": "in over your head とほぼ同義。水泳のイメージから。"
+    }
+  ],
+  "quiz": {
+    "sentence": "The young pitcher ____ in his first play-off start.",
+    "options": ["weathered the storm", "rose to the occasion", "bit the bullet"],
+    "answer": "B",
+    "why": "rose to the occasion＝ピンチで力を発揮するという意味。"
+  },
+  "caption": "困難・ピンチで使うイディオム5つ 💪\n\n1. bite the bullet｜覚悟を決める\n2. in hot water｜困った立場に\n3. weather the storm｜困難を乗り越える\n4. rise to the occasion｜実力を発揮する\n5. out of your depth｜手に負えない\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #英語イディオム #英語上級 #英検1級 #英語表現 #大人の英語 #日常英語 #英語話せるようになりたい #英語好きな人と繋がりたい #englishidioms #learnenglish #englishvocabulary #advancedenglish"
+}

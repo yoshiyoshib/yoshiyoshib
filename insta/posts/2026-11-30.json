@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-30",
+  "no": 27,
+  "kind": "phrasal",
+  "status": "approved",
+  "theme": {
+    "en": "Phrasal verbs for emotions",
+    "ja": "感情・気持ちを表す句動詞"
+  },
+  "items": [
+    {
+      "term": "bottle up",
+      "ipa": "/ˈbɑːtl ʌp/",
+      "pos": "phrasal verb",
+      "ja": "（感情を）ため込む",
+      "definition": "To suppress or keep strong emotions inside without expressing them.",
+      "example": "He **bottled up** his grief for years before finally breaking down.",
+      "example_ja": "彼は長年悲しみをため込み、ついに感情が爆発した。",
+      "note": "bottled-up feelings の形で形容詞的にも使えます。"
+    },
+    {
+      "term": "lash out",
+      "ipa": "/ˈlæʃ aʊt/",
+      "pos": "phrasal verb",
+      "ja": "（怒りを）ぶつける、激しく反応する",
+      "definition": "To react suddenly and aggressively, usually out of anger or frustration.",
+      "example": "When criticized in public, the CEO **lashed out** at the journalist.",
+      "example_ja": "公の場で批判されると、そのCEOは記者に激しく非難した。",
+      "note": "lash out at [人] の形が一般的。物理的にも比喩的にも使います。"
+    },
+    {
+      "term": "act out",
+      "ipa": "/ˈækt aʊt/",
+      "pos": "phrasal verb",
+      "ja": "感情的なストレスや苦痛を問題行動で表す",
+      "definition": "To express emotional stress or pain through disruptive behavior.",
+      "example": "Children who feel neglected often **act out** in class.",
+      "example_ja": "無視された子どもは授業中に問題行動を起こしやすい。",
+      "note": "「場面を演じる・実演する」の意味でも使います。"
+    },
+    {
+      "term": "work through",
+      "ipa": "/ˈwɜːrk θruː/",
+      "pos": "phrasal verb",
+      "ja": "（問題・感情を）乗り越える",
+      "definition": "To process and gradually resolve a painful experience.",
+      "example": "It took him years to **work through** his fear of failure.",
+      "example_ja": "失敗への恐怖を乗り越えるのに、何年もかかった。",
+      "note": "work through it の形でも使います。"
+    },
+    {
+      "term": "simmer down",
+      "ipa": "/ˈsɪmər daʊn/",
+      "pos": "phrasal verb",
+      "ja": "（怒りが）徐々に収まる",
+      "definition": "To gradually calm down after feeling angry or agitated.",
+      "example": "Give him some space and he'll **simmer down** eventually.",
+      "example_ja": "少し距離を置けば、彼もいずれ落ち着くだろう。",
+      "note": "calm down より口語的な表現です。"
+    }
+  ],
+  "quiz": {
+    "sentence": "After the argument, he needed an hour to ____.",
+    "options": ["bottle up", "lash out", "simmer down"],
+    "answer": "C",
+    "why": "simmer down＝激しくなった感情が時間をかけて徐々に収まるという文脈に合う。"
+  },
+  "caption": "感情・気持ちを表す句動詞5つ 🧠\n\n1. bottle up｜（感情を）ため込む\n2. lash out｜怒りをぶつける\n3. act out｜感情を行動で表す\n4. work through｜困難を乗り越える\n5. simmer down｜（怒りが）収まる\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #句動詞 #英語上級 #英検1級 #英語表現 #大人の英語 #日常英語 #英語話せるようになりたい #英語好きな人と繋がりたい #phrasalverbs #learnenglish #englishvocabulary #englishgrammar"
+}

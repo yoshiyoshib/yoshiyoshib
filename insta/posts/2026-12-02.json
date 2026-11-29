@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-02",
+  "no": 29,
+  "kind": "word",
+  "level": "C1",
+  "status": "approved",
+  "theme": {
+    "en": "C1 adjectives for news and social issues",
+    "ja": "社会・ニュースに出てくるC1形容詞"
+  },
+  "items": [
+    {
+      "term": "detrimental",
+      "ipa": "/ˌdet.rɪˈmen.tl/",
+      "pos": "adjective",
+      "ja": "有害な、悪影響を及ぼす",
+      "definition": "Causing harm or damage to something.",
+      "example": "Excessive screen time can be **detrimental** to children's sleep and focus.",
+      "example_ja": "スクリーンを見すぎることは、子どもの睡眠や集中力に悪影響を与える恐れがある。",
+      "note": "be detrimental to ～ の形で使うのが基本。harmful より硬い語。"
+    },
+    {
+      "term": "volatile",
+      "ipa": "/ˈvɑːl.ə.tl/",
+      "pos": "adjective",
+      "ja": "不安定な、変動しやすい",
+      "definition": "Likely to change suddenly and unpredictably, often in a dangerous way.",
+      "example": "The **volatile** situation in the region made aid delivery extremely difficult.",
+      "example_ja": "地域情勢が不安定なため、支援物資の配送が困難を極めた。",
+      "note": "化学では「揮発性の」。性格にも使います（気分が激しく変わる）。"
+    },
+    {
+      "term": "convoluted",
+      "ipa": "/ˈkɑːn.vəˌluː.tɪd/",
+      "pos": "adjective",
+      "ja": "複雑すぎてわかりにくい、込み入った",
+      "definition": "Extremely complicated and difficult to follow or understand.",
+      "example": "The tax code is **convoluted** enough that most people hire an accountant.",
+      "example_ja": "税法は複雑すぎるため、ほとんどの人は会計士を雇う。",
+      "note": "物語・説明・手続きが「回りくどい」場合に使います。"
+    },
+    {
+      "term": "pervasive",
+      "ipa": "/pərˈveɪ.sɪv/",
+      "pos": "adjective",
+      "ja": "広く行き渡った、蔓延している",
+      "definition": "Spreading through or existing in every part of something.",
+      "example": "Misinformation has become **pervasive** on social media platforms.",
+      "example_ja": "誤った情報がSNS上に広く蔓延するようになった。",
+      "note": "名詞は pervasiveness。ネガティブな文脈で頻出します。"
+    },
+    {
+      "term": "divisive",
+      "ipa": "/dɪˈvaɪ.sɪv/",
+      "pos": "adjective",
+      "ja": "分裂を引き起こす、意見を二分する",
+      "definition": "Causing strong disagreement or hostility among people.",
+      "example": "The **divisive** referendum left the country deeply split along regional lines.",
+      "example_ja": "その国民投票は意見を二分し、国民を地域ごとに深く分裂させた。",
+      "note": "a divisive figure（論争の的になる人物）の形もよく使います。"
+    }
+  ],
+  "quiz": {
+    "sentence": "The new policy proved ____ — supporters and critics clashed across the country.",
+    "options": ["pervasive", "convoluted", "divisive"],
+    "answer": "C",
+    "why": "divisive＝賛否が激しく二分され、社会的な対立を引き起こすという文脈に合う。"
+  },
+  "caption": "社会・ニュースに出てくるC1形容詞5つ 📰\n\n1. detrimental｜有害な\n2. volatile｜不安定な\n3. convoluted｜複雑すぎる\n4. pervasive｜広く蔓延した\n5. divisive｜意見を二分する\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英単語 #英語勉強 #英語上級 #英検1級 #IELTS #英語表現 #大人の英語 #英語好きな人と繋がりたい #語彙力 #englishvocabulary #learnenglish #advancedenglish #C1english"
+}
