@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-07",
+  "no": 30,
+  "kind": "phrasal",
+  "status": "approved",
+  "theme": {
+    "en": "Phrasal verbs for discussions and arguments",
+    "ja": "議論・話し合いで使う句動詞"
+  },
+  "items": [
+    {
+      "term": "bring up",
+      "ipa": "/brɪŋ ʌp/",
+      "pos": "phrasal verb",
+      "ja": "話題を持ち出す",
+      "definition": "To introduce or mention a topic in a conversation.",
+      "example": "She **brought up** the salary issue during the team meeting.",
+      "example_ja": "彼女はチームミーティング中に給与の問題を話題として持ち出した。",
+      "note": "bring out（取り出す）と混同しやすいので注意。"
+    },
+    {
+      "term": "talk over",
+      "ipa": "/tɔːk ˈoʊvər/",
+      "pos": "phrasal verb",
+      "ja": "じっくり話し合う",
+      "definition": "To discuss a problem or decision carefully with another person.",
+      "example": "We need to **talk over** the proposal before we commit to it.",
+      "example_ja": "決定する前に、その提案についてじっくり話し合う必要がある。",
+      "note": "talk through も似た意味で使える。"
+    },
+    {
+      "term": "hear out",
+      "ipa": "/hɪr aʊt/",
+      "pos": "phrasal verb",
+      "ja": "最後まで聞く",
+      "definition": "To listen to someone patiently until they have finished speaking.",
+      "example": "Please **hear me out** before you make up your mind.",
+      "example_ja": "決める前にどうか最後まで私の話を聞いてください。",
+      "note": "分離可能。hear her out のように目的語が間に入る。"
+    },
+    {
+      "term": "back down",
+      "ipa": "/bæk daʊn/",
+      "pos": "phrasal verb",
+      "ja": "主張を引っ込める",
+      "definition": "To withdraw from a position or stop insisting on a previous claim.",
+      "example": "Neither side was willing to **back down** after the heated debate.",
+      "example_ja": "白熱した議論の後も、どちらの側も主張を取り下げようとしなかった。",
+      "note": "back off も似た意味。back down は議論の場でよく使う。"
+    },
+    {
+      "term": "hash out",
+      "ipa": "/hæʃ aʊt/",
+      "pos": "phrasal verb",
+      "ja": "話し合って決める",
+      "definition": "To discuss something in detail until an agreement or solution is reached.",
+      "example": "The team spent two hours **hashing out** the terms of the contract.",
+      "example_ja": "チームは2時間かけて契約の条件を話し合って決めた。",
+      "note": "カジュアルな語。ビジネスの場でもよく使われる。"
+    }
+  ],
+  "quiz": {
+    "sentence": "The two sides finally sat down to ____ the details of the agreement.",
+    "options": ["bring up", "hash out", "back down"],
+    "answer": "B",
+    "why": "合意の詳細をじっくり話し合って決める → hash out"
+  },
+  "caption": "議論・話し合いで使う句動詞5つ 💬\n\n1. bring up｜話題に持ち出す\n2. talk over｜じっくり話し合う\n3. hear out｜最後まで聞く\n4. back down｜主張を引っ込める\n5. hash out｜話し合って決める\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #句動詞 #英語上級 #英検1級 #英語表現 #大人の英語 #日常英語 #英語話せるようになりたい #英語好きな人と繋がりたい #phrasalverbs #learnenglish #englishvocabulary #englishgrammar #discussionskills"
+}

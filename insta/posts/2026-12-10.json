@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-10",
+  "no": 33,
+  "kind": "phrasal",
+  "status": "approved",
+  "theme": {
+    "en": "Phrasal verbs for tech and business",
+    "ja": "テクノロジー・ビジネスで使う句動詞"
+  },
+  "items": [
+    {
+      "term": "opt out",
+      "ipa": "/ɑpt aʊt/",
+      "pos": "phrasal verb",
+      "ja": "参加しないことを選ぶ、登録解除する",
+      "definition": "To choose not to take part in something.",
+      "example": "Users can **opt out** of data tracking in the settings.",
+      "example_ja": "ユーザーは設定でデータ追跡を解除できる。",
+      "note": "opt in（参加）と対で覚えよう。"
+    },
+    {
+      "term": "roll out",
+      "ipa": "/roʊl aʊt/",
+      "pos": "phrasal verb",
+      "ja": "段階的に展開・導入する",
+      "definition": "To gradually launch or introduce a new product, service, or plan.",
+      "example": "The company plans to **roll out** the new feature to all users by March.",
+      "example_ja": "その会社は3月までに全ユーザーへ新機能を段階的に展開する予定だ。",
+      "note": "名詞 rollout（展開・リリース）という形でも使える。"
+    },
+    {
+      "term": "phase out",
+      "ipa": "/feɪz aʊt/",
+      "pos": "phrasal verb",
+      "ja": "段階的に廃止する",
+      "definition": "To gradually stop using, producing, or supplying something over time.",
+      "example": "The government plans to **phase out** gas-powered vehicles by 2035.",
+      "example_ja": "政府は2035年までにガソリン車を段階的に廃止する計画だ。",
+      "note": "名詞形 phase-out も使える。roll out の対義語的存在。"
+    },
+    {
+      "term": "tap into",
+      "ipa": "/tæp ˈɪntuː/",
+      "pos": "phrasal verb",
+      "ja": "活用する、引き出す",
+      "definition": "To access and make use of a resource or skill.",
+      "example": "The startup aims to **tap into** the demand for AI tools.",
+      "example_ja": "そのスタートアップはAIツールへの需要を活用しようとしている。",
+      "note": "tap into one's potential も一緒に覚えよう。"
+    },
+    {
+      "term": "back up",
+      "ipa": "/bæk ʌp/",
+      "pos": "phrasal verb",
+      "ja": "バックアップをとる",
+      "definition": "To make a copy of data to protect against loss.",
+      "example": "Always **back up** your files before updating your system.",
+      "example_ja": "システムを更新する前には必ずファイルのバックアップをとろう。",
+      "note": "名詞形 backup（バックアップ）もよく使われる。"
+    }
+  ],
+  "quiz": {
+    "sentence": "The company decided to ____ the old software once the new system was ready.",
+    "options": ["opt out", "phase out", "tap into"],
+    "answer": "B",
+    "why": "新システム導入後、旧ソフトを段階的に廃止する → phase out"
+  },
+  "caption": "テクノロジー・ビジネスで使う句動詞5つ 💻\n\n1. opt out｜参加しないを選ぶ\n2. roll out｜段階的に展開する\n3. phase out｜段階的に廃止する\n4. tap into｜活用する\n5. back up｜バックアップをとる\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #句動詞 #英語上級 #英検1級 #英語表現 #大人の英語 #英語話せるようになりたい #英語好きな人と繋がりたい #テクノロジー英語 #phrasalverbs #learnenglish #englishvocabulary #englishgrammar"
+}

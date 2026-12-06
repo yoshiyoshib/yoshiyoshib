@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-09",
+  "no": 32,
+  "kind": "word",
+  "level": "C1",
+  "status": "approved",
+  "theme": {
+    "en": "C1 adjectives for change and challenge",
+    "ja": "変化・課題を表すC1形容詞"
+  },
+  "items": [
+    {
+      "term": "imminent",
+      "ipa": "/ˈɪmɪnənt/",
+      "pos": "adjective",
+      "ja": "差し迫った、今にも起こりそうな",
+      "definition": "About to happen very soon, often used for something threatening.",
+      "example": "Officials warned the public that a major earthquake was **imminent**.",
+      "example_ja": "当局は、大地震が差し迫っているとして市民に警告した。",
+      "note": "eminent（著名な）と混同しやすいので要注意。"
+    },
+    {
+      "term": "susceptible",
+      "ipa": "/səˈsɛptɪbəl/",
+      "pos": "adjective",
+      "ja": "影響を受けやすい、弱い",
+      "definition": "Easily affected, harmed, or influenced by something.",
+      "example": "People under chronic stress are more **susceptible** to illness.",
+      "example_ja": "慢性的なストレス下にある人は病気にかかりやすい。",
+      "note": "be susceptible to ～ の形で使うのが基本。"
+    },
+    {
+      "term": "unprecedented",
+      "ipa": "/ʌnˈprɛsɪdɛntɪd/",
+      "pos": "adjective",
+      "ja": "前例のない",
+      "definition": "Never having happened or existed before in history.",
+      "example": "The storm caused **unprecedented** flooding across the entire region.",
+      "example_ja": "その嵐は地域全体に前例のない洪水をもたらした。",
+      "note": "un-（否定）＋ precedent（前例）から来る語。ニュース頻出。"
+    },
+    {
+      "term": "formidable",
+      "ipa": "/ˈfɔːrmɪdəbəl/",
+      "pos": "adjective",
+      "ja": "手ごわい、圧倒的な",
+      "definition": "Inspiring respect or fear due to impressive power, skill, or difficulty.",
+      "example": "Launching a startup in this market is a **formidable** challenge.",
+      "example_ja": "このマーケットでスタートアップを立ち上げるのは手ごわい挑戦だ。",
+      "note": "恐れと尊敬の両方を含む語。formidably（副詞）も使える。"
+    },
+    {
+      "term": "obsolete",
+      "ipa": "/ˌɑːbsəˈliːt/",
+      "pos": "adjective",
+      "ja": "時代遅れの、使われなくなった",
+      "definition": "No longer used or useful because something newer has replaced it.",
+      "example": "Fax machines have become largely **obsolete** in modern workplaces.",
+      "example_ja": "ファックスは現代の職場ではほぼ時代遅れになった。",
+      "note": "名詞形 obsolescence（陳腐化）もビジネスで頻出。"
+    }
+  ],
+  "quiz": {
+    "sentence": "Some older programming languages have become ____ as faster tools emerge.",
+    "options": ["imminent", "susceptible", "obsolete"],
+    "answer": "C",
+    "why": "新しいツールに置き換えられ使われなくなる → obsolete（時代遅れ）"
+  },
+  "caption": "変化・課題を表すC1形容詞5つ 📈\n\n1. imminent｜差し迫った\n2. susceptible｜影響を受けやすい\n3. unprecedented｜前例のない\n4. formidable｜手ごわい\n5. obsolete｜時代遅れの\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英単語 #英語勉強 #英語上級 #英検1級 #IELTS #英語表現 #大人の英語 #英語好きな人と繋がりたい #語彙力 #englishvocabulary #learnenglish #advancedenglish #C1english"
+}

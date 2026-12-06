@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-08",
+  "no": 31,
+  "kind": "idiom",
+  "status": "approved",
+  "theme": {
+    "en": "Idioms for preparation and foresight",
+    "ja": "準備と先読みのイディオム"
+  },
+  "items": [
+    {
+      "term": "leave no stone unturned",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "あらゆる手を尽くす",
+      "definition": "To try every possible method or action to achieve something.",
+      "example": "The rescue team **left no stone unturned** in their search for survivors.",
+      "example_ja": "救助隊は生存者を探すためにあらゆる手を尽くした。",
+      "note": "石の下を全部調べる → 徹底的に探すイメージから。"
+    },
+    {
+      "term": "have something up your sleeve",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "秘策を持っている",
+      "definition": "To have a secret plan or advantage that you have not yet revealed.",
+      "example": "Don't underestimate her — she always has something **up her sleeve**.",
+      "example_ja": "彼女を軽く見てはいけない。いつも秘策を持っている。",
+      "note": "トランプのイカサマ師が袖にカードを隠す場面から。"
+    },
+    {
+      "term": "hedge your bets",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "リスクを分散させる",
+      "definition": "To reduce risk by supporting or investing in more than one option.",
+      "example": "She **hedged her bets** by applying to both large and small firms.",
+      "example_ja": "大企業にも中小企業にも応募することでリスクを分散させた。",
+      "note": "元の賭けと逆の賭けも同時に張ってリスクを抑える、賭博の用語から。"
+    },
+    {
+      "term": "cover your bases",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "全方位に備える",
+      "definition": "To prepare for every possible situation or outcome before acting.",
+      "example": "We printed extra copies just to **cover our bases**.",
+      "example_ja": "万が一に備えて、念のためコピーを余分に印刷した。",
+      "note": "野球のベースを全部守るイメージから。アメリカ英語らしい表現。"
+    },
+    {
+      "term": "play it by ear",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "状況に応じて臨機応変に対応する",
+      "definition": "To handle a situation as it develops without a fixed plan.",
+      "example": "We don't have a strict agenda, so let's just **play it by ear**.",
+      "example_ja": "決まった議題がないので、状況を見ながら進めよう。",
+      "note": "楽譜なしで音を聴きながら演奏する、という意味から。"
+    }
+  ],
+  "quiz": {
+    "sentence": "She didn't have a strict schedule — she decided to ____ and adapt.",
+    "options": ["hedge her bets", "play it by ear", "cover her bases"],
+    "answer": "B",
+    "why": "決まった予定なしに状況を見ながら対応する → play it by ear"
+  },
+  "caption": "準備と先読みのイディオム5つ 🃏\n\n1. leave no stone unturned｜あらゆる手を尽くす\n2. have something up your sleeve｜秘策を持っている\n3. hedge your bets｜リスクを分散させる\n4. cover your bases｜全方位に備える\n5. play it by ear｜臨機応変に対応する\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #英語イディオム #英語上級 #英検1級 #英語表現 #大人の英語 #日常英語 #英語話せるようになりたい #英語好きな人と繋がりたい #englishidioms #learnenglish #englishvocabulary #advancedenglish"
+}
