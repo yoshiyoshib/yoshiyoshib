@@ -29,7 +29,7 @@
       "comments": 0,
       "total_interactions": 1
     },
-    "collected": "2026-12-07T00:35:53.711Z"
+    "collected": "2026-12-08T06:14:24.727Z"
   },
   "2026-11-06": {
     "kind": "idiom",
@@ -55,7 +55,7 @@
     "story": {
       "error": "17901437292672681: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:54.227Z"
+    "collected": "2026-12-08T06:14:25.143Z"
   },
   "2026-11-07": {
     "kind": "word",
@@ -82,7 +82,7 @@
     "story": {
       "error": "18091406912260591: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:54.953Z"
+    "collected": "2026-12-08T06:14:25.486Z"
   },
   "2026-11-08": {
     "kind": "review",
@@ -102,7 +102,7 @@
     "story": {
       "error": "17920391178526780: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:55.332Z"
+    "collected": "2026-12-08T06:14:25.795Z"
   },
   "2026-11-09": {
     "kind": "phrasal",
@@ -128,7 +128,7 @@
     "story": {
       "error": "18044973278831446: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:55.848Z"
+    "collected": "2026-12-08T06:14:26.243Z"
   },
   "2026-11-10": {
     "kind": "idiom",
@@ -154,7 +154,7 @@
     "story": {
       "error": "18122545960965174: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:56.205Z"
+    "collected": "2026-12-08T06:14:26.570Z"
   },
   "2026-11-11": {
     "kind": "word",
@@ -181,7 +181,7 @@
     "story": {
       "error": "18101420243434163: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:57.214Z"
+    "collected": "2026-12-08T06:14:27.438Z"
   },
   "2026-11-12": {
     "kind": "phrasal",
@@ -207,7 +207,7 @@
     "story": {
       "error": "17954645193317317: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:58.071Z"
+    "collected": "2026-12-08T06:14:28.313Z"
   },
   "2026-11-13": {
     "kind": "idiom",
@@ -233,7 +233,7 @@
     "story": {
       "error": "18208440958375586: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:58.564Z"
+    "collected": "2026-12-08T06:14:28.724Z"
   },
   "2026-11-14": {
     "kind": "word",
@@ -260,7 +260,7 @@
     "story": {
       "error": "18115608524139261: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:59.160Z"
+    "collected": "2026-12-08T06:14:29.171Z"
   },
   "2026-11-15": {
     "kind": "review",
@@ -280,7 +280,7 @@
     "story": {
       "error": "17913136392302513: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:35:59.621Z"
+    "collected": "2026-12-08T06:14:29.881Z"
   },
   "2026-11-16": {
     "kind": "phrasal",
@@ -306,7 +306,7 @@
     "story": {
       "error": "18446600809181471: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:36:00.069Z"
+    "collected": "2026-12-08T06:14:30.190Z"
   },
   "2026-11-17": {
     "kind": "idiom",
@@ -321,6 +321,29 @@
     "story": {
       "error": "18122245280517322: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-07T00:36:00.160Z"
+    "collected": "2026-12-08T06:14:30.241Z"
+  },
+  "2026-12-07": {
+    "kind": "phrasal",
+    "theme": "議論・話し合いで使う句動詞",
+    "terms": [
+      "bring up",
+      "talk over",
+      "hear out",
+      "back down",
+      "hash out"
+    ],
+    "feed": {
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "follows": 0,
+      "profile_visits": 0
+    },
+    "collected": "2026-12-08T06:14:30.585Z"
   }
 }
