@@ -29,7 +29,7 @@
       "comments": 0,
       "total_interactions": 1
     },
-    "collected": "2026-12-10T07:53:39.420Z"
+    "collected": "2026-12-11T09:25:05.064Z"
   },
   "2026-11-06": {
     "kind": "idiom",
@@ -55,7 +55,7 @@
     "story": {
       "error": "17901437292672681: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:40.349Z"
+    "collected": "2026-12-11T09:25:05.499Z"
   },
   "2026-11-07": {
     "kind": "word",
@@ -82,7 +82,7 @@
     "story": {
       "error": "18091406912260591: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:40.871Z"
+    "collected": "2026-12-11T09:25:05.954Z"
   },
   "2026-11-08": {
     "kind": "review",
@@ -102,7 +102,7 @@
     "story": {
       "error": "17920391178526780: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:41.412Z"
+    "collected": "2026-12-11T09:25:06.328Z"
   },
   "2026-11-09": {
     "kind": "phrasal",
@@ -128,7 +128,7 @@
     "story": {
       "error": "18044973278831446: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:41.826Z"
+    "collected": "2026-12-11T09:25:06.770Z"
   },
   "2026-11-10": {
     "kind": "idiom",
@@ -154,7 +154,7 @@
     "story": {
       "error": "18122545960965174: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:42.272Z"
+    "collected": "2026-12-11T09:25:07.212Z"
   },
   "2026-11-11": {
     "kind": "word",
@@ -181,7 +181,7 @@
     "story": {
       "error": "18101420243434163: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:42.637Z"
+    "collected": "2026-12-11T09:25:07.664Z"
   },
   "2026-11-12": {
     "kind": "phrasal",
@@ -207,7 +207,7 @@
     "story": {
       "error": "17954645193317317: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:43.065Z"
+    "collected": "2026-12-11T09:25:08.099Z"
   },
   "2026-11-13": {
     "kind": "idiom",
@@ -233,7 +233,7 @@
     "story": {
       "error": "18208440958375586: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:43.509Z"
+    "collected": "2026-12-11T09:25:08.474Z"
   },
   "2026-11-14": {
     "kind": "word",
@@ -260,7 +260,7 @@
     "story": {
       "error": "18115608524139261: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:43.986Z"
+    "collected": "2026-12-11T09:25:08.868Z"
   },
   "2026-11-15": {
     "kind": "review",
@@ -280,7 +280,7 @@
     "story": {
       "error": "17913136392302513: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:44.438Z"
+    "collected": "2026-12-11T09:25:09.399Z"
   },
   "2026-11-16": {
     "kind": "phrasal",
@@ -306,7 +306,7 @@
     "story": {
       "error": "18446600809181471: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:45.432Z"
+    "collected": "2026-12-11T09:25:09.834Z"
   },
   "2026-11-17": {
     "kind": "idiom",
@@ -321,7 +321,7 @@
     "story": {
       "error": "18122245280517322: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-10T07:53:45.537Z"
+    "collected": "2026-12-11T09:25:09.892Z"
   },
   "2026-12-07": {
     "kind": "phrasal",
@@ -344,7 +344,7 @@
       "follows": 0,
       "profile_visits": 0
     },
-    "collected": "2026-12-10T07:53:45.821Z"
+    "collected": "2026-12-11T09:25:10.245Z"
   },
   "2026-12-08": {
     "kind": "idiom",
@@ -370,7 +370,7 @@
     "story": {
       "error": "18148291033589788: Unsupported get request. Object with ID '18148291033589788' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
     },
-    "collected": "2026-12-10T07:53:46.505Z"
+    "collected": "2026-12-11T09:25:11.009Z"
   },
   "2026-12-09": {
     "kind": "word",
@@ -397,6 +397,32 @@
     "story": {
       "error": "18131211659485271: Unsupported get request. Object with ID '18131211659485271' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
     },
-    "collected": "2026-12-10T07:53:47.109Z"
+    "collected": "2026-12-11T09:25:11.578Z"
+  },
+  "2026-12-10": {
+    "kind": "phrasal",
+    "theme": "テクノロジー・ビジネスで使う句動詞",
+    "terms": [
+      "opt out",
+      "roll out",
+      "phase out",
+      "tap into",
+      "back up"
+    ],
+    "feed": {
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "follows": 0,
+      "profile_visits": 0
+    },
+    "story": {
+      "error": "18104288531398937: (#10) Not enough viewers for the media to show insights"
+    },
+    "collected": "2026-12-11T09:25:12.570Z"
   }
 }
