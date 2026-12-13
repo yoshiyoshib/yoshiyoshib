@@ -11,7 +11,7 @@
   "items": [
     {
       "term": "articulate",
-      "ipa": "/ɑːrˈtɪk.jʊ.lɪt/",
+      "ipa": "/ɑːrˈtɪk.jə.lɪt/",
       "pos": "adjective",
       "ja": "明確に表現できる、話し方が上手な",
       "definition": "Able to express thoughts and ideas clearly and effectively in speech or writing.",
@@ -44,7 +44,7 @@
       "ipa": "/ˈfɔːrθ.raɪt/",
       "pos": "adjective",
       "ja": "率直な、歯に衣着せぬ",
-      "definition": "Direct and outspoken in manner; frank without being rude or unkind.",
+      "definition": "Direct and outspoken in manner; going straight to the point without evasiveness or ambiguity.",
       "example": "I appreciate her **forthright** style — she tells you exactly what she thinks.",
       "example_ja": "彼女の率直なスタイルが好きだ、思っていることをそのまま言ってくれる。",
       "note": "candid とほぼ同義だが、より積極的に「はっきり言う」ニュアンス。"
@@ -61,7 +61,7 @@
     }
   ],
   "quiz": {
-    "sentence": "The professor is known for being ____  — he never wastes words in class.",
+    "sentence": "The professor is known for being ____ — he never wastes words in class.",
     "options": ["verbose", "concise", "forthright"],
     "answer": "B",
     "why": "「無駄な言葉を使わない」という説明から concise（簡潔）が正解"
