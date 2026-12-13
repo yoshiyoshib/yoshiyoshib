@@ -3,7 +3,7 @@
   "no": 39,
   "kind": "word",
   "level": "C1",
-  "status": "draft",
+  "status": "approved",
   "theme": {
     "en": "C1 adjectives for communication style",
     "ja": "話し方・表現スタイルを表すC1形容詞"
@@ -44,10 +44,10 @@
       "ipa": "/ˈfɔːrθ.raɪt/",
       "pos": "adjective",
       "ja": "率直な、歯に衣着せぬ",
-      "definition": "Direct and outspoken in manner; going straight to the point without evasiveness or ambiguity.",
-      "example": "I appreciate her **forthright** style — she tells you exactly what she thinks.",
-      "example_ja": "彼女の率直なスタイルが好きだ、思っていることをそのまま言ってくれる。",
-      "note": "candid とほぼ同義だが、より積極的に「はっきり言う」ニュアンス。"
+      "definition": "Direct and outspoken; going straight to the point without evasiveness.",
+      "example": "I appreciate her **forthright** style — she says exactly what she thinks.",
+      "example_ja": "彼女の率直なスタイルが好きだ。思うことをそのまま言ってくれる。",
+      "note": "candid と似るが、より積極的に言い切るニュアンス。"
     },
     {
       "term": "verbose",

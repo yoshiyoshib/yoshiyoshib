@@ -2,7 +2,7 @@
   "date": "2026-12-17",
   "no": 40,
   "kind": "phrasal",
-  "status": "draft",
+  "status": "approved",
   "theme": {
     "en": "Phrasal verbs for spending and money",
     "ja": "買い物・お金の句動詞"
@@ -46,7 +46,7 @@
       "definition": "To contribute money with a group of people for a shared purchase or expense.",
       "example": "We all **chipped in** to buy a gift for our manager's retirement.",
       "example_ja": "部長の退職祝いにみんなでお金を出し合ってプレゼントを買った。",
-      "note": "意見を「口をはさむ」意味でも使われる（chip in with an idea）。"
+      "note": "意見を「口をはさむ」意味でも使える。"
     },
     {
       "term": "stash away",

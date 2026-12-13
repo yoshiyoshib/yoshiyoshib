@@ -2,7 +2,7 @@
   "date": "2026-12-15",
   "no": 38,
   "kind": "idiom",
-  "status": "draft",
+  "status": "approved",
   "theme": {
     "en": "Idioms for decisions and risk",
     "ja": "決断・リスクのイディオム"
@@ -16,7 +16,7 @@
       "definition": "To decide to do something risky or significant after hesitating.",
       "example": "She finally **took the plunge** and quit her job to launch a startup.",
       "example_ja": "彼女はついに思い切って仕事を辞め、スタートアップを立ち上げた。",
-      "note": "「jump in at the deep end」とほぼ同義。ポジティブなニュアンス。"
+      "note": "「dive in headfirst」と似た表現だが、take the plunge は迷いの末に決断するニュアンスが強い。ポジティブなニュアンス。"
     },
     {
       "term": "sit on the fence",
@@ -44,9 +44,9 @@
       "pos": "idiom",
       "ja": "その問題が起きたときに考える",
       "definition": "To deal with a problem only when it actually occurs, not in advance.",
-      "example": "Don't stress about relocating — just **cross that bridge when you come to it**.",
-      "example_ja": "転居のことは心配しないで、問題が出たらそのとき考えよう。",
-      "note": "「今は考えなくていい、なったらなった時に」と安心させる表現。"
+      "example": "Don't stress — just **cross that bridge when you come to it**.",
+      "example_ja": "心配しないで、問題が出たらそのとき考えよう。",
+      "note": "問題が出たときに対処すればいい、と安心させる表現。"
     },
     {
       "term": "put all your eggs in one basket",
@@ -60,10 +60,10 @@
     }
   ],
   "quiz": {
-    "sentence": "She was nervous, but she finally ____ and bought her first apartment alone.",
+    "sentence": "She hesitated but finally ____ and bought a house.",
     "options": ["sat on the fence", "took the plunge", "put all her eggs in one basket"],
     "answer": "B",
     "why": "長く迷った後に「思い切って踏み出した」文脈なので take the plunge が正解"
   },
-  "caption": "決断とリスクのイディオム5つ 🎯\n\n1. take the plunge｜思い切って踏み出す\n2. sit on the fence｜どっちつかずの態度を取る\n3. bite off more than you can chew｜手に余ることを引き受ける\n4. cross that bridge when you come to it｜その時に考える\n5. put all your eggs in one basket｜一つのものに全てを賭ける\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #英語イディオム #英語上級 #英検1級 #英語表現 #大人の英語 #日常英語 #英語話せるようになりたい #英語好きな人と繋がりたい #englishidioms #learnenglish #englishvocabulary #advancedenglish"
+  "caption": "決断とリスクのイディオム5つ 🎯\n\n1. take the plunge｜思い切って踏み出す\n2. sit on the fence｜どっちつかずの態度を取る\n3. bite off more than you can chew｜手に余ることを引き受ける\n4. cross that bridge when you come to it｜問題が起きたときに考える\n5. put all your eggs in one basket｜一つのものに全てを賭ける\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #英語イディオム #英語上級 #英検1級 #英語表現 #大人の英語 #日常英語 #英語話せるようになりたい #英語好きな人と繋がりたい #englishidioms #learnenglish #englishvocabulary #advancedenglish"
 }
