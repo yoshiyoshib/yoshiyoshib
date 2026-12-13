@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-16",
+  "no": 39,
+  "kind": "word",
+  "level": "C1",
+  "status": "draft",
+  "theme": {
+    "en": "C1 adjectives for communication style",
+    "ja": "話し方・表現スタイルを表すC1形容詞"
+  },
+  "items": [
+    {
+      "term": "articulate",
+      "ipa": "/ɑːrˈtɪk.jʊ.lɪt/",
+      "pos": "adjective",
+      "ja": "明確に表現できる、話し方が上手な",
+      "definition": "Able to express thoughts and ideas clearly and effectively in speech or writing.",
+      "example": "She gave an **articulate** explanation of the new policy to the entire team.",
+      "example_ja": "彼女はチーム全員に新しい方針を明確に説明した。",
+      "note": "動詞の articulate（明確に表現する）も頻出。"
+    },
+    {
+      "term": "concise",
+      "ipa": "/kənˈsaɪs/",
+      "pos": "adjective",
+      "ja": "簡潔な、無駄のない",
+      "definition": "Giving the necessary information clearly and briefly, without extra words.",
+      "example": "His **concise** email got straight to the point without any filler.",
+      "example_ja": "彼の簡潔なメールは余分な言葉なしに要点だけ伝えた。",
+      "note": "「brief」より「内容が凝縮されている」ニュアンスが強い。"
+    },
+    {
+      "term": "eloquent",
+      "ipa": "/ˈel.ə.kwənt/",
+      "pos": "adjective",
+      "ja": "雄弁な、説得力のある",
+      "definition": "Fluent and persuasive in speech or writing, often moving the listener.",
+      "example": "The senator delivered an **eloquent** speech that moved the entire audience.",
+      "example_ja": "上院議員は聴衆全員を感動させる雄弁な演説をした。",
+      "note": "名詞形 eloquence（雄弁さ）もフォーマルな文章で頻出。"
+    },
+    {
+      "term": "forthright",
+      "ipa": "/ˈfɔːrθ.raɪt/",
+      "pos": "adjective",
+      "ja": "率直な、歯に衣着せぬ",
+      "definition": "Direct and outspoken in manner; frank without being rude or unkind.",
+      "example": "I appreciate her **forthright** style — she tells you exactly what she thinks.",
+      "example_ja": "彼女の率直なスタイルが好きだ、思っていることをそのまま言ってくれる。",
+      "note": "candid とほぼ同義だが、より積極的に「はっきり言う」ニュアンス。"
+    },
+    {
+      "term": "verbose",
+      "ipa": "/vɜːrˈboʊs/",
+      "pos": "adjective",
+      "ja": "くどい、冗長な",
+      "definition": "Using far more words than are necessary; unnecessarily wordy or long-winded.",
+      "example": "The **verbose** contract took three hours to read and fully understand.",
+      "example_ja": "くどい契約書は読んで完全に理解するのに3時間かかった。",
+      "note": "否定的なニュアンス。名詞形は verbosity（冗長さ）。"
+    }
+  ],
+  "quiz": {
+    "sentence": "The professor is known for being ____  — he never wastes words in class.",
+    "options": ["verbose", "concise", "forthright"],
+    "answer": "B",
+    "why": "「無駄な言葉を使わない」という説明から concise（簡潔）が正解"
+  },
+  "caption": "話し方・表現スタイルを表すC1形容詞5つ 🗣️\n\n1. articulate｜明確に表現できる\n2. concise｜簡潔な\n3. eloquent｜雄弁な\n4. forthright｜率直な\n5. verbose｜くどい、冗長な\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英単語 #英語勉強 #英語上級 #英検1級 #IELTS #英語表現 #大人の英語 #英語好きな人と繋がりたい #語彙力 #englishvocabulary #learnenglish #advancedenglish #C1english"
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-15",
+  "no": 38,
+  "kind": "idiom",
+  "status": "draft",
+  "theme": {
+    "en": "Idioms for decisions and risk",
+    "ja": "決断・リスクのイディオム"
+  },
+  "items": [
+    {
+      "term": "take the plunge",
+      "ipa": "/teɪk ðə plʌndʒ/",
+      "pos": "idiom",
+      "ja": "思い切って踏み出す",
+      "definition": "To decide to do something risky or significant after hesitating.",
+      "example": "She finally **took the plunge** and quit her job to launch a startup.",
+      "example_ja": "彼女はついに思い切って仕事を辞め、スタートアップを立ち上げた。",
+      "note": "「jump in at the deep end」とほぼ同義。ポジティブなニュアンス。"
+    },
+    {
+      "term": "sit on the fence",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "どっちつかずの態度を取る",
+      "definition": "To avoid committing to a decision or choosing either side of an argument.",
+      "example": "The senator kept **sitting on the fence** instead of stating his position.",
+      "example_ja": "その上院議員は立場を明らかにせず、ずっとどっちつかずでいた。",
+      "note": "優柔不断や無責任な態度を批判するときに使われることが多い。"
+    },
+    {
+      "term": "bite off more than you can chew",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "手に余ることを引き受ける",
+      "definition": "To attempt something too difficult or take on more than you can handle.",
+      "example": "He **bit off more than he could chew** by taking on three projects at once.",
+      "example_ja": "一度に3つのプロジェクトを引き受け、彼は手に余る状況になった。",
+      "note": "食べ物を口に入れすぎてかめない、というイメージから。"
+    },
+    {
+      "term": "cross that bridge when you come to it",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "その問題が起きたときに考える",
+      "definition": "To deal with a problem only when it actually occurs, not in advance.",
+      "example": "Don't stress about relocating — just **cross that bridge when you come to it**.",
+      "example_ja": "転居のことは心配しないで、問題が出たらそのとき考えよう。",
+      "note": "「今は考えなくていい、なったらなった時に」と安心させる表現。"
+    },
+    {
+      "term": "put all your eggs in one basket",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "一つのものに全てを賭ける",
+      "definition": "To risk everything on a single plan, person, or investment.",
+      "example": "Don't **put all your eggs in one basket** — apply to several universities.",
+      "example_ja": "一校だけに賭けないで、複数の大学に応募しよう。",
+      "note": "投資やキャリアなど、リスク分散を促す文脈で特によく使われる。"
+    }
+  ],
+  "quiz": {
+    "sentence": "She was nervous, but she finally ____ and bought her first apartment alone.",
+    "options": ["sat on the fence", "took the plunge", "put all her eggs in one basket"],
+    "answer": "B",
+    "why": "長く迷った後に「思い切って踏み出した」文脈なので take the plunge が正解"
+  },
+  "caption": "決断とリスクのイディオム5つ 🎯\n\n1. take the plunge｜思い切って踏み出す\n2. sit on the fence｜どっちつかずの態度を取る\n3. bite off more than you can chew｜手に余ることを引き受ける\n4. cross that bridge when you come to it｜その時に考える\n5. put all your eggs in one basket｜一つのものに全てを賭ける\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #英語イディオム #英語上級 #英検1級 #英語表現 #大人の英語 #日常英語 #英語話せるようになりたい #英語好きな人と繋がりたい #englishidioms #learnenglish #englishvocabulary #advancedenglish"
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-17",
+  "no": 40,
+  "kind": "phrasal",
+  "status": "draft",
+  "theme": {
+    "en": "Phrasal verbs for spending and money",
+    "ja": "買い物・お金の句動詞"
+  },
+  "items": [
+    {
+      "term": "splash out",
+      "ipa": "/splæʃ aʊt/",
+      "pos": "phrasal verb",
+      "ja": "奮発する、大金を使う",
+      "definition": "To spend a lot of money on something, especially as a treat or celebration.",
+      "example": "They **splashed out** on a luxury hotel to celebrate their anniversary.",
+      "example_ja": "記念日を祝うために奮発してラグジュアリーホテルに泊まった。",
+      "note": "米国では「splurge」とほぼ同義。splash out on ～ の形が基本。"
+    },
+    {
+      "term": "shop around",
+      "ipa": "/ʃɑːp əˈraʊnd/",
+      "pos": "phrasal verb",
+      "ja": "価格・品質を比較検討する",
+      "definition": "To compare prices and options at different stores or providers before buying.",
+      "example": "Always **shop around** before signing up for a new phone plan.",
+      "example_ja": "新しいスマホプランを契約する前に必ず比較検討しよう。",
+      "note": "商品だけでなく、保険・ローンなどのサービスにも使える。"
+    },
+    {
+      "term": "cough up",
+      "ipa": "/kɒf ʌp/",
+      "pos": "phrasal verb",
+      "ja": "しぶしぶ払う",
+      "definition": "To pay money, especially when you are reluctant or unwilling to do so.",
+      "example": "The landlord finally made him **cough up** the overdue rent.",
+      "example_ja": "大家はついに彼に滞納していた家賃を渋々払わせた。",
+      "note": "口語的でやや informal。義務を果たさざるを得ない場面で使う。"
+    },
+    {
+      "term": "chip in",
+      "ipa": "/tʃɪp ɪn/",
+      "pos": "phrasal verb",
+      "ja": "お金を出し合う、カンパする",
+      "definition": "To contribute money with a group of people for a shared purchase or expense.",
+      "example": "We all **chipped in** to buy a gift for our manager's retirement.",
+      "example_ja": "部長の退職祝いにみんなでお金を出し合ってプレゼントを買った。",
+      "note": "意見を「口をはさむ」意味でも使われる（chip in with an idea）。"
+    },
+    {
+      "term": "stash away",
+      "ipa": "/stæʃ əˈweɪ/",
+      "pos": "phrasal verb",
+      "ja": "こっそり貯める、隠し持つ",
+      "definition": "To save money secretly or store it somewhere safe and hidden for later use.",
+      "example": "She had **stashed away** enough for a down payment on a house.",
+      "example_ja": "彼女は家の頭金分をこっそりと貯めていた。",
+      "note": "物や食べ物を「隠しておく」場面にも使える汎用的な句動詞。"
+    }
+  ],
+  "quiz": {
+    "sentence": "We all ____ for the birthday cake — it was only ¥500 each.",
+    "options": ["shopped around", "stashed away", "chipped in"],
+    "answer": "C",
+    "why": "「みんなでお金を出し合った」文脈なので chip in が正解"
+  },
+  "caption": "買い物・お金の句動詞5つ 💸\n\n1. splash out｜奮発する\n2. shop around｜価格・品質を比較検討する\n3. cough up｜しぶしぶ払う\n4. chip in｜お金を出し合う\n5. stash away｜こっそり貯める\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語勉強 #英語句動詞 #英語上級 #英検1級 #英語表現 #大人の英語 #日常英語 #英語話せるようになりたい #英語好きな人と繋がりたい #englishphrasalverbs #learnenglish #englishvocabulary #advancedenglish"
+}
