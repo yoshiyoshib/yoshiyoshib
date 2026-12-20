@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-22",
+  "no": 42,
+  "kind": "idiom",
+  "status": "approved",
+  "theme": {
+    "en": "Idioms for luck and turning points",
+    "ja": "幸運・好機・逆転のイディオム"
+  },
+  "items": [
+    {
+      "term": "a blessing in disguise",
+      "ipa": "",
+      "pos": "noun phrase",
+      "ja": "災い転じて福となるもの",
+      "definition": "Something that seems bad at first but turns out to be good.",
+      "example": "Losing that job turned out to be **a blessing in disguise**.",
+      "example_ja": "あの仕事を失ったことは、結果的に幸運だった。",
+      "note": "turn out to be ~ の形でよく使う。"
+    },
+    {
+      "term": "dodge a bullet",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "危機を間一髪で免れる",
+      "definition": "To narrowly avoid a serious problem or danger.",
+      "example": "Skipping that risky deal meant we **dodged a bullet**.",
+      "example_ja": "危ない取引を見送って、私たちは危機を免れた。",
+      "note": "「銃弾をかわす」が由来。米国でよく使う。"
+    },
+    {
+      "term": "strike while the iron is hot",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "好機を逃さず行動する",
+      "definition": "To act quickly while the conditions are favorable.",
+      "example": "Demand is surging, so let's **strike while the iron is hot**.",
+      "example_ja": "需要が急増しているので、好機を逃さず動こう。",
+      "note": "鍛冶屋が熱いうちに鉄を打つ作業が由来。"
+    },
+    {
+      "term": "a long shot",
+      "ipa": "",
+      "pos": "noun phrase",
+      "ja": "見込みの薄い挑戦",
+      "definition": "An attempt that is unlikely to succeed but is worth trying.",
+      "example": "Getting a refund is **a long shot**, but it's worth asking.",
+      "example_ja": "返金は望み薄だが、聞いてみる価値はある。",
+      "note": "It's a long shot, but ~ の形が定番。"
+    },
+    {
+      "term": "the tables have turned",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "形勢が逆転した",
+      "definition": "The situation has reversed, so the weaker side now has the advantage.",
+      "example": "Now **the tables have turned**, and she is interviewing him.",
+      "example_ja": "形勢は逆転し、今では彼女が彼を面接している。",
+      "note": "現在完了形で使うのが基本。"
+    }
+  ],
+  "quiz": {
+    "sentence": "Winning the grant is ____, but I'll apply anyway.",
+    "options": [
+      "a blessing in disguise",
+      "the tables have turned",
+      "a long shot"
+    ],
+    "answer": "C",
+    "why": "「望み薄だが応募する」ので a long shot が正解"
+  },
+  "caption": "幸運・好機・逆転で使うイディオム5つ 🍀\n\n1. a blessing in disguise｜災い転じて福となるもの\n2. dodge a bullet｜危機を間一髪で免れる\n3. strike while the iron is hot｜好機を逃さず行動する\n4. a long shot｜見込みの薄い挑戦\n5. the tables have turned｜形勢が逆転した\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英語イディオム #英語勉強 #英語中級 #英語上級 #英検準1級 #英検1級 #英語表現 #大人の英語 #英語好きな人と繋がりたい #idioms #learnenglish #englishidioms #englishexpressions #americanenglish"
+}

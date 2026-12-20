@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-21",
+  "no": 41,
+  "kind": "phrasal",
+  "status": "approved",
+  "theme": {
+    "en": "Phrasal verbs for persuasion and pushback",
+    "ja": "説得・反論・受け流しの句動詞"
+  },
+  "items": [
+    {
+      "term": "win over",
+      "ipa": "/wɪn ˈoʊ.vɚ/",
+      "pos": "phrasal verb",
+      "ja": "味方につける、説得して支持させる",
+      "definition": "To persuade someone who was doubtful or opposed to support you.",
+      "example": "She **won** the skeptical investors **over** with a clear demo.",
+      "example_ja": "彼女は明快なデモで懐疑的な投資家たちを味方につけた。",
+      "note": "win A over / win over A の両方の語順が可能。"
+    },
+    {
+      "term": "play down",
+      "ipa": "/ˌpleɪ ˈdaʊn/",
+      "pos": "phrasal verb",
+      "ja": "控えめに言う、軽く見せる",
+      "definition": "To make something seem less important, serious or bad than it really is.",
+      "example": "The CEO tried to **play down** the impact of the data leak.",
+      "example_ja": "CEOは情報漏えいの影響を小さく見せようとした。",
+      "note": "反対は play up（大げさに強調する）。"
+    },
+    {
+      "term": "brush off",
+      "ipa": "/ˌbrʌʃ ˈɔːf/",
+      "pos": "phrasal verb",
+      "ja": "取り合わない、軽くあしらう",
+      "definition": "To dismiss someone or something without giving it serious thought.",
+      "example": "He **brushed off** my concerns and moved on to the next topic.",
+      "example_ja": "彼は私の懸念を軽くあしらい、次の話題に移った。",
+      "note": "名詞 brush-off（冷たいあしらい）もある。"
+    },
+    {
+      "term": "push back",
+      "ipa": "/ˌpʊʃ ˈbæk/",
+      "pos": "phrasal verb",
+      "ja": "反対する、抵抗する",
+      "definition": "To resist or object to an idea, request or plan.",
+      "example": "Several managers **pushed back** against the new reporting rules.",
+      "example_ja": "数人の管理職が新しい報告ルールに反対した。",
+      "note": "pushback は名詞でも。ビジネスで頻出。"
+    },
+    {
+      "term": "call out",
+      "ipa": "/ˌkɑːl ˈaʊt/",
+      "pos": "phrasal verb",
+      "ja": "公然と非難する、間違いを指摘する",
+      "definition": "To criticize someone publicly for doing something wrong.",
+      "example": "A colleague **called** him **out** for taking credit for her work.",
+      "example_ja": "同僚は、彼女の仕事の手柄を横取りしたと彼を公然と非難した。",
+      "note": "SNSでの「名指しの批判」にもよく使う。"
+    }
+  ],
+  "quiz": {
+    "sentence": "It took months to ____ the skeptical board.",
+    "options": [
+      "push back",
+      "win over",
+      "call out"
+    ],
+    "answer": "B",
+    "why": "「懐疑的な相手を説得する」ので win over が正解"
+  },
+  "caption": "説得・反論・受け流しで使う句動詞5つ 💬\n\n1. win over｜味方につける\n2. play down｜控えめに言う\n3. brush off｜軽くあしらう\n4. push back｜反対する\n5. call out｜公然と非難する\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #句動詞 #英語勉強 #英語中級 #英語上級 #英検準1級 #英検1級 #ビジネス英語 #大人の英語 #英語表現 #英語好きな人と繋がりたい #phrasalverbs #learnenglish #englishphrases #businessenglish"
+}

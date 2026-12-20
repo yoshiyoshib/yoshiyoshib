@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-23",
+  "no": 43,
+  "kind": "word",
+  "level": "C1",
+  "status": "approved",
+  "theme": {
+    "en": "C1 words for change and influence",
+    "ja": "変化・影響を語るC1単語"
+  },
+  "items": [
+    {
+      "term": "incremental",
+      "ipa": "/ˌɪŋ.krəˈmen.t̬əl/",
+      "pos": "adjective",
+      "ja": "段階的な、少しずつの",
+      "definition": "Increasing or happening in small, gradual steps.",
+      "example": "The team made **incremental** improvements to the app each week.",
+      "example_ja": "チームは毎週、アプリを少しずつ改善した。",
+      "note": "副詞は incrementally。名詞 increment は「増分」。"
+    },
+    {
+      "term": "pivotal",
+      "ipa": "/ˈpɪv.ə.t̬əl/",
+      "pos": "adjective",
+      "ja": "極めて重要な、決定的な",
+      "definition": "Of great importance because other things depend on it.",
+      "example": "Her **pivotal** role in the talks saved the deal.",
+      "example_ja": "交渉での彼女の決定的な役割が契約を救った。",
+      "note": "pivot（軸）から。a pivotal moment が定番。"
+    },
+    {
+      "term": "mitigate",
+      "ipa": "/ˈmɪt̬.ə.ɡeɪt/",
+      "pos": "verb",
+      "ja": "和らげる、軽減する",
+      "definition": "To make something harmful or severe less serious.",
+      "example": "Planting trees can **mitigate** the effects of urban heat.",
+      "example_ja": "植樹は都市の暑さの影響を和らげることができる。",
+      "note": "名詞は mitigation。mitigate risk が定番。"
+    },
+    {
+      "term": "undermine",
+      "ipa": "/ˌʌn.dɚˈmaɪn/",
+      "pos": "verb",
+      "ja": "徐々に弱める、損なう",
+      "definition": "To weaken something or someone gradually, often in a hidden way.",
+      "example": "Constant rumors began to **undermine** his authority.",
+      "example_ja": "絶えない噂が彼の権威を徐々に損ない始めた。",
+      "note": "信頼・権威・努力を弱めるときの定番。"
+    },
+    {
+      "term": "foster",
+      "ipa": "/ˈfɔː.stɚ/",
+      "pos": "verb",
+      "ja": "育む、促進する",
+      "definition": "To encourage something good to develop over time.",
+      "example": "Good managers **foster** trust by listening before they decide.",
+      "example_ja": "よい管理職は、決める前に耳を傾けて信頼を育む。",
+      "note": "foster a culture of ~ が定番。里親の意味も。"
+    }
+  ],
+  "quiz": {
+    "sentence": "Regular check-ups can ____ health risks early on.",
+    "options": [
+      "undermine",
+      "mitigate",
+      "foster"
+    ],
+    "answer": "B",
+    "why": "「リスクを和らげる」ので mitigate が正解"
+  },
+  "caption": "変化・影響を語るC1単語5つ 📈\n\n1. incremental｜段階的な\n2. pivotal｜極めて重要な\n3. mitigate｜和らげる、軽減する\n4. undermine｜徐々に弱める\n5. foster｜育む、促進する\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #英単語 #英語勉強 #英語上級 #英検1級 #IELTS #TOEFL #英語表現 #大人の英語 #英語好きな人と繋がりたい #語彙力 #englishvocabulary #learnenglish #advancedenglish #C1english"
+}
