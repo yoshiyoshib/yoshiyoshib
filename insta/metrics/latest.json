@@ -29,7 +29,7 @@
       "comments": 0,
       "total_interactions": 1
     },
-    "collected": "2026-12-22T00:59:03.177Z"
+    "collected": "2026-12-22T23:30:27.848Z"
   },
   "2026-11-06": {
     "kind": "idiom",
@@ -55,7 +55,7 @@
     "story": {
       "error": "17901437292672681: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:03.596Z"
+    "collected": "2026-12-22T23:30:28.378Z"
   },
   "2026-11-07": {
     "kind": "word",
@@ -82,7 +82,7 @@
     "story": {
       "error": "18091406912260591: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:04.048Z"
+    "collected": "2026-12-22T23:30:28.967Z"
   },
   "2026-11-08": {
     "kind": "review",
@@ -102,7 +102,7 @@
     "story": {
       "error": "17920391178526780: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:04.484Z"
+    "collected": "2026-12-22T23:30:29.663Z"
   },
   "2026-11-09": {
     "kind": "phrasal",
@@ -128,7 +128,7 @@
     "story": {
       "error": "18044973278831446: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:04.950Z"
+    "collected": "2026-12-22T23:30:30.179Z"
   },
   "2026-11-10": {
     "kind": "idiom",
@@ -154,7 +154,7 @@
     "story": {
       "error": "18122545960965174: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:05.317Z"
+    "collected": "2026-12-22T23:30:30.588Z"
   },
   "2026-11-11": {
     "kind": "word",
@@ -181,7 +181,7 @@
     "story": {
       "error": "18101420243434163: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:05.798Z"
+    "collected": "2026-12-22T23:30:31.173Z"
   },
   "2026-11-12": {
     "kind": "phrasal",
@@ -207,7 +207,7 @@
     "story": {
       "error": "17954645193317317: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:06.215Z"
+    "collected": "2026-12-22T23:30:31.680Z"
   },
   "2026-11-13": {
     "kind": "idiom",
@@ -233,7 +233,7 @@
     "story": {
       "error": "18208440958375586: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:06.675Z"
+    "collected": "2026-12-22T23:30:32.101Z"
   },
   "2026-11-14": {
     "kind": "word",
@@ -260,7 +260,7 @@
     "story": {
       "error": "18115608524139261: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:07.368Z"
+    "collected": "2026-12-22T23:30:32.560Z"
   },
   "2026-11-15": {
     "kind": "review",
@@ -280,7 +280,7 @@
     "story": {
       "error": "17913136392302513: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:07.895Z"
+    "collected": "2026-12-22T23:30:33.009Z"
   },
   "2026-11-16": {
     "kind": "phrasal",
@@ -306,7 +306,7 @@
     "story": {
       "error": "18446600809181471: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:08.382Z"
+    "collected": "2026-12-22T23:30:33.548Z"
   },
   "2026-11-17": {
     "kind": "idiom",
@@ -321,7 +321,7 @@
     "story": {
       "error": "18122245280517322: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:08.445Z"
+    "collected": "2026-12-22T23:30:33.632Z"
   },
   "2026-12-07": {
     "kind": "phrasal",
@@ -344,7 +344,7 @@
       "follows": 0,
       "profile_visits": 0
     },
-    "collected": "2026-12-22T00:59:08.739Z"
+    "collected": "2026-12-22T23:30:34.177Z"
   },
   "2026-12-08": {
     "kind": "idiom",
@@ -370,7 +370,7 @@
     "story": {
       "error": "18148291033589788: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:09.226Z"
+    "collected": "2026-12-22T23:30:34.668Z"
   },
   "2026-12-09": {
     "kind": "word",
@@ -397,7 +397,7 @@
     "story": {
       "error": "18131211659485271: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:09.695Z"
+    "collected": "2026-12-22T23:30:35.023Z"
   },
   "2026-12-10": {
     "kind": "phrasal",
@@ -423,7 +423,7 @@
     "story": {
       "error": "18104288531398937: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:10.229Z"
+    "collected": "2026-12-22T23:30:35.532Z"
   },
   "2026-12-15": {
     "kind": "idiom",
@@ -446,7 +446,7 @@
       "follows": 0,
       "profile_visits": 0
     },
-    "collected": "2026-12-22T00:59:10.680Z"
+    "collected": "2026-12-22T23:30:35.880Z"
   },
   "2026-12-16": {
     "kind": "word",
@@ -473,7 +473,7 @@
     "story": {
       "error": "18119009135148378: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-22T00:59:11.169Z"
+    "collected": "2026-12-22T23:30:36.326Z"
   },
   "2026-12-17": {
     "kind": "phrasal",
@@ -499,7 +499,7 @@
     "story": {
       "error": "18424258867158039: Unsupported get request. Object with ID '18424258867158039' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
     },
-    "collected": "2026-12-22T00:59:11.747Z"
+    "collected": "2026-12-22T23:30:36.879Z"
   },
   "2026-12-21": {
     "kind": "phrasal",
@@ -522,6 +522,32 @@
       "follows": 0,
       "profile_visits": 0
     },
-    "collected": "2026-12-22T00:59:12.094Z"
+    "collected": "2026-12-22T23:30:37.240Z"
+  },
+  "2026-12-22": {
+    "kind": "idiom",
+    "theme": "幸運・好機・逆転のイディオム",
+    "terms": [
+      "a blessing in disguise",
+      "dodge a bullet",
+      "strike while the iron is hot",
+      "a long shot",
+      "the tables have turned"
+    ],
+    "feed": {
+      "reach": 0,
+      "views": 0,
+      "saved": 0,
+      "shares": 0,
+      "likes": 0,
+      "comments": 0,
+      "total_interactions": 0,
+      "follows": 0,
+      "profile_visits": 0
+    },
+    "story": {
+      "error": "18047170100639158: (#10) Not enough viewers for the media to show insights"
+    },
+    "collected": "2026-12-22T23:30:39.002Z"
   }
 }
