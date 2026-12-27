@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-28",
+  "no": 44,
+  "kind": "phrasal",
+  "status": "approved",
+  "theme": {
+    "en": "Phrasal verbs for time and effort",
+    "ja": "努力・やり遂げる・屈する・怠ける句動詞"
+  },
+  "items": [
+    {
+      "term": "buckle down",
+      "ipa": "/ˈbʌk.əl daʊn/",
+      "pos": "phrasal verb",
+      "ja": "本腰を入れる",
+      "definition": "To start working seriously and with full effort.",
+      "example": "She had to **buckle down** to finish the report before Friday.",
+      "example_ja": "彼女は金曜までに報告書を仕上げるため、本腰を入れる必要があった。",
+      "note": "buckle down to ~ で「～に本腰を入れる」。"
+    },
+    {
+      "term": "slog through",
+      "ipa": "/slɑːɡ θruː/",
+      "pos": "phrasal verb",
+      "ja": "苦労してやり通す",
+      "definition": "To work through something long and tedious with great effort.",
+      "example": "We had to **slog through** hundreds of emails after the trip.",
+      "example_ja": "出張後、私たちは何百通ものメールを苦労して片付けねばならなかった。",
+      "note": "slog は「重い足取りで進む」。"
+    },
+    {
+      "term": "wrap up",
+      "ipa": "/ræp ʌp/",
+      "pos": "phrasal verb",
+      "ja": "締めくくる、終える",
+      "definition": "To bring something to a close or finish it.",
+      "example": "Let's **wrap** the meeting **up** before noon.",
+      "example_ja": "正午前に会議を終わらせましょう。",
+      "note": "会議では wrap up が定番。名詞は wrap-up。"
+    },
+    {
+      "term": "knuckle under",
+      "ipa": "/ˈnʌk.əl ˈʌn.dɚ/",
+      "pos": "phrasal verb",
+      "ja": "屈服する、折れる",
+      "definition": "To give in to pressure or authority.",
+      "example": "He refused to **knuckle under** to the pressure.",
+      "example_ja": "彼は圧力に屈することを拒んだ。",
+      "note": "knuckle under to ~ で「～に屈する」。pressure や authority とよく使う。"
+    },
+    {
+      "term": "slack off",
+      "ipa": "/slæk ɔːf/",
+      "pos": "phrasal verb",
+      "ja": "手を抜く、怠ける",
+      "definition": "To work less hard than you should.",
+      "example": "Productivity drops when people **slack off** near the holidays.",
+      "example_ja": "休暇前に皆が手を抜くと、生産性は下がる。",
+      "note": "くだけた表現。同義は goof off。"
+    }
+  ],
+  "quiz": {
+    "sentence": "After weeks of procrastination, she finally had to ____ and study.",
+    "options": [
+      "wrap up",
+      "buckle down",
+      "slack off"
+    ],
+    "answer": "B",
+    "why": "「本腰を入れて勉強する」ので buckle down が正解"
+  },
+  "caption": "努力・やり遂げる・屈する・怠けるときの句動詞5つ ⏳\n\n1. buckle down｜本腰を入れる\n2. slog through｜苦労してやり通す\n3. wrap up｜締めくくる、終える\n4. knuckle under｜屈服する、折れる\n5. slack off｜手を抜く、怠ける\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #句動詞 #英語勉強 #英語中級 #英語上級 #英検準1級 #英検1級 #ビジネス英語 #大人の英語 #英語表現 #英語好きな人と繋がりたい #phrasalverbs #learnenglish #englishphrases #businessenglish"
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-29",
+  "no": 45,
+  "kind": "idiom",
+  "status": "approved",
+  "theme": {
+    "en": "Idioms for year-end reflection and fresh starts",
+    "ja": "年末の振り返りと新しいスタートのイディオム"
+  },
+  "items": [
+    {
+      "term": "turn over a new leaf",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "心を入れ替える、再出発する",
+      "definition": "To change your behavior and start doing things better.",
+      "example": "He promised to **turn over a new leaf** after the New Year.",
+      "example_ja": "彼は新年から心を入れ替えると約束した。",
+      "note": "leaf は本の「ページ」の意味。"
+    },
+    {
+      "term": "wipe the slate clean",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "過去を水に流す",
+      "definition": "To forget past mistakes and start again.",
+      "example": "The apology **wiped the slate clean** between the two partners.",
+      "example_ja": "その謝罪で二人の過去のわだかまりは水に流された。",
+      "note": "slate は書いて消せる石板。clean slate「白紙の状態」とも。"
+    },
+    {
+      "term": "hit the ground running",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "好調な滑り出しをする",
+      "definition": "To start something quickly and with energy.",
+      "example": "The new hires **hit the ground running** in their first week.",
+      "example_ja": "新入社員は初週から勢いよくスタートを切った。",
+      "note": "準備万端で、着手した瞬間から全力で動き出すニュアンス。"
+    },
+    {
+      "term": "a clean break",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "きっぱりした決別",
+      "definition": "A complete and final separation from something.",
+      "example": "She made **a clean break** from her old career.",
+      "example_ja": "彼女は以前のキャリアときっぱり決別した。",
+      "note": "make a clean break で使う。"
+    },
+    {
+      "term": "start from scratch",
+      "ipa": "",
+      "pos": "idiom",
+      "ja": "ゼロからやり直す",
+      "definition": "To begin again from the very beginning, using nothing from before.",
+      "example": "After the failed launch, they decided to **start from scratch**.",
+      "example_ja": "発売の失敗後、彼らはゼロからやり直すことにした。",
+      "note": "scratch は「出発線」。from scratch で「最初から」。"
+    }
+  ],
+  "quiz": {
+    "sentence": "After the scandal, he vowed to ____ and rebuild trust.",
+    "options": [
+      "turn over a new leaf",
+      "a clean break",
+      "start from scratch"
+    ],
+    "answer": "A",
+    "why": "「心を入れ替える」ので turn over a new leaf が正解"
+  },
+  "caption": "年末の振り返りと新しいスタートに使うイディオム5つ 🎍\n\n1. turn over a new leaf｜心を入れ替える\n2. wipe the slate clean｜過去を水に流す\n3. hit the ground running｜好調な滑り出しをする\n4. a clean break｜きっぱりした決別\n5. start from scratch｜ゼロからやり直す\n\n最後のスライドのクイズ、答えをコメントで教えてください👇\n正解は明日の朝のストーリーで発表します。\n保存して、明日もう一度見返すと定着しやすいです。\n\n.\n.\n.\n#英語学習 #イディオム #英語勉強 #英語上級 #英検準1級 #英検1級 #IELTS #TOEFL #英語表現 #大人の英語 #英語好きな人と繋がりたい #englishidioms #learnenglish #englishphrases #advancedenglish"
+}
