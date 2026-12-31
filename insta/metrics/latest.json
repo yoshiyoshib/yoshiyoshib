@@ -29,7 +29,7 @@
       "comments": 0,
       "total_interactions": 1
     },
-    "collected": "2026-12-30T23:58:16.591Z"
+    "collected": "2026-12-31T23:52:06.490Z"
   },
   "2026-11-06": {
     "kind": "idiom",
@@ -55,7 +55,7 @@
     "story": {
       "error": "17901437292672681: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:17.047Z"
+    "collected": "2026-12-31T23:52:06.985Z"
   },
   "2026-11-07": {
     "kind": "word",
@@ -82,7 +82,7 @@
     "story": {
       "error": "18091406912260591: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:17.426Z"
+    "collected": "2026-12-31T23:52:07.337Z"
   },
   "2026-11-08": {
     "kind": "review",
@@ -102,7 +102,7 @@
     "story": {
       "error": "17920391178526780: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:17.788Z"
+    "collected": "2026-12-31T23:52:07.846Z"
   },
   "2026-11-09": {
     "kind": "phrasal",
@@ -128,7 +128,7 @@
     "story": {
       "error": "18044973278831446: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:18.282Z"
+    "collected": "2026-12-31T23:52:08.233Z"
   },
   "2026-11-10": {
     "kind": "idiom",
@@ -154,7 +154,7 @@
     "story": {
       "error": "18122545960965174: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:18.658Z"
+    "collected": "2026-12-31T23:52:08.508Z"
   },
   "2026-11-11": {
     "kind": "word",
@@ -181,7 +181,7 @@
     "story": {
       "error": "18101420243434163: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:19.039Z"
+    "collected": "2026-12-31T23:52:08.905Z"
   },
   "2026-11-12": {
     "kind": "phrasal",
@@ -207,7 +207,7 @@
     "story": {
       "error": "17954645193317317: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:19.390Z"
+    "collected": "2026-12-31T23:52:09.207Z"
   },
   "2026-11-13": {
     "kind": "idiom",
@@ -233,7 +233,7 @@
     "story": {
       "error": "18208440958375586: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:19.782Z"
+    "collected": "2026-12-31T23:52:09.535Z"
   },
   "2026-11-14": {
     "kind": "word",
@@ -260,7 +260,7 @@
     "story": {
       "error": "18115608524139261: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:20.419Z"
+    "collected": "2026-12-31T23:52:09.999Z"
   },
   "2026-11-15": {
     "kind": "review",
@@ -280,7 +280,7 @@
     "story": {
       "error": "17913136392302513: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:20.873Z"
+    "collected": "2026-12-31T23:52:10.365Z"
   },
   "2026-11-16": {
     "kind": "phrasal",
@@ -306,7 +306,7 @@
     "story": {
       "error": "18446600809181471: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:21.470Z"
+    "collected": "2026-12-31T23:52:10.699Z"
   },
   "2026-11-17": {
     "kind": "idiom",
@@ -321,7 +321,7 @@
     "story": {
       "error": "18122245280517322: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:21.525Z"
+    "collected": "2026-12-31T23:52:10.738Z"
   },
   "2026-12-07": {
     "kind": "phrasal",
@@ -344,7 +344,7 @@
       "follows": 0,
       "profile_visits": 0
     },
-    "collected": "2026-12-30T23:58:21.823Z"
+    "collected": "2026-12-31T23:52:11.003Z"
   },
   "2026-12-08": {
     "kind": "idiom",
@@ -370,7 +370,7 @@
     "story": {
       "error": "18148291033589788: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:22.196Z"
+    "collected": "2026-12-31T23:52:11.568Z"
   },
   "2026-12-09": {
     "kind": "word",
@@ -397,7 +397,7 @@
     "story": {
       "error": "18131211659485271: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:22.638Z"
+    "collected": "2026-12-31T23:52:11.955Z"
   },
   "2026-12-10": {
     "kind": "phrasal",
@@ -423,7 +423,7 @@
     "story": {
       "error": "18104288531398937: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:22.950Z"
+    "collected": "2026-12-31T23:52:13.171Z"
   },
   "2026-12-15": {
     "kind": "idiom",
@@ -446,7 +446,7 @@
       "follows": 0,
       "profile_visits": 0
     },
-    "collected": "2026-12-30T23:58:23.234Z"
+    "collected": "2026-12-31T23:52:13.465Z"
   },
   "2026-12-16": {
     "kind": "word",
@@ -473,7 +473,7 @@
     "story": {
       "error": "18119009135148378: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:23.539Z"
+    "collected": "2026-12-31T23:52:13.794Z"
   },
   "2026-12-17": {
     "kind": "phrasal",
@@ -499,7 +499,7 @@
     "story": {
       "error": "18424258867158039: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:23.883Z"
+    "collected": "2026-12-31T23:52:14.245Z"
   },
   "2026-12-21": {
     "kind": "phrasal",
@@ -522,7 +522,7 @@
       "follows": 0,
       "profile_visits": 0
     },
-    "collected": "2026-12-30T23:58:24.179Z"
+    "collected": "2026-12-31T23:52:14.556Z"
   },
   "2026-12-22": {
     "kind": "idiom",
@@ -548,7 +548,7 @@
     "story": {
       "error": "18047170100639158: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:24.559Z"
+    "collected": "2026-12-31T23:52:14.832Z"
   },
   "2026-12-23": {
     "kind": "word",
@@ -575,7 +575,7 @@
     "story": {
       "error": "18195513736414344: (#100) Tried accessing nonexisting field (insights)"
     },
-    "collected": "2026-12-30T23:58:25.032Z"
+    "collected": "2026-12-31T23:52:15.243Z"
   },
   "2026-12-28": {
     "kind": "phrasal",
@@ -598,7 +598,7 @@
       "follows": 0,
       "profile_visits": 0
     },
-    "collected": "2026-12-30T23:58:25.317Z"
+    "collected": "2026-12-31T23:52:15.497Z"
   },
   "2026-12-29": {
     "kind": "idiom",
@@ -624,7 +624,7 @@
     "story": {
       "error": "17959054515346872: Unsupported get request. Object with ID '17959054515346872' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
     },
-    "collected": "2026-12-30T23:58:25.712Z"
+    "collected": "2026-12-31T23:52:15.919Z"
   },
   "2026-12-30": {
     "kind": "word",
@@ -649,8 +649,15 @@
       "profile_visits": 0
     },
     "story": {
-      "error": "18347689249279597: (#10) Not enough viewers for the media to show insights"
+      "error": "18347689249279597: Unsupported get request. Object with ID '18347689249279597' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api"
     },
-    "collected": "2026-12-30T23:58:26.508Z"
+    "collected": "2026-12-31T23:52:16.294Z"
+  },
+  "2026-12-31": {
+    "terms": [],
+    "story": {
+      "error": "17928530196223532: (#10) Not enough viewers for the media to show insights"
+    },
+    "collected": "2026-12-31T23:52:16.848Z"
   }
 }
